@@ -4,7 +4,7 @@ import { usePathname } from 'next/navigation'
 import { Footer } from '@/components/footer'
 
 // Routes that supply their own footer, or deliberately have none
-const ROUTES_WITHOUT_FOOTER = ['/studio', '/shepherds7']
+const ROUTES_WITHOUT_FOOTER = ['/studio', '/shepherd7']
 
 export function FooterWrapper() {
   const pathname = usePathname()

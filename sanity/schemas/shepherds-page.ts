@@ -2,7 +2,7 @@ const shepherdsPageSchema = {
   name: 'shepherdsPage',
   title: 'Shepherds & Wolves Page',
   type: 'document',
-  description: 'Settings for the /shepherds7 sales page. Only one of these is needed.',
+  description: 'Settings for the /shepherd7 sales page. Only one of these is needed.',
   fields: [
     {
       name: 'checkoutUrl',

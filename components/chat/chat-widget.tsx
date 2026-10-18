@@ -15,7 +15,7 @@ import { usePathname } from 'next/navigation'
 const ROUTES_WITHOUT_CHAT = ['/school-of-encounter', '/studio', '/camp-admin']
 
 /** Funnel pages with a mobile sticky CTA the bubble would otherwise cover */
-const ROUTES_WITH_STICKY_CTA = ['/camp', '/shepherds7']
+const ROUTES_WITH_STICKY_CTA = ['/camp', '/shepherd7']
 
 const WIDGET_ID = '6aae64f608a179ce38555784'
 

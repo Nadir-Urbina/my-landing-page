@@ -99,7 +99,7 @@ export async function POST(request: NextRequest) {
 
       case 'shepherdsPage':
         // Revalidate the Shepherds and Wolves sales page
-        pathsToRevalidate.push('/shepherds7')
+        pathsToRevalidate.push('/shepherd7')
         break
 
       case 'campTent':

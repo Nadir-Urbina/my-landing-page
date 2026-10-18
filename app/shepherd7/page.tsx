@@ -35,12 +35,12 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  alternates: { canonical: '/shepherds7' },
+  alternates: { canonical: '/shepherd7' },
   openGraph: {
     title: 'Shepherds and Wolves Masterclass — A Biblical Guide to Protecting the Church',
     description: DESCRIPTION,
     type: 'website',
-    url: '/shepherds7',
+    url: '/shepherd7',
     images: [{ url: '/shepherds7/banner.png', width: 1672, height: 941 }],
   },
   twitter: {
@@ -66,7 +66,7 @@ function SectionLabel({ children }: { children: React.ReactNode }) {
   )
 }
 
-export default async function Shepherds7Page() {
+export default async function Shepherd7Page() {
   const settings = await getShepherdsPage()
 
   const checkoutUrl = settings?.checkoutUrl || CHECKOUT_URL_FALLBACK
@@ -82,7 +82,7 @@ export default async function Shepherds7Page() {
     name: 'Shepherds and Wolves Masterclass',
     description: DESCRIPTION,
     image: 'https://drjoshuatodd.com/shepherds7/banner.png',
-    url: 'https://drjoshuatodd.com/shepherds7',
+    url: 'https://drjoshuatodd.com/shepherd7',
     inLanguage: 'en',
     provider: { '@type': 'Person', name: 'Dr. Joshua Todd', url: 'https://drjoshuatodd.com/about' },
     hasCourseInstance: {

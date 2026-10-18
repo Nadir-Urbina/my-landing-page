@@ -39,6 +39,22 @@ const nextConfig = {
         destination: 'https://ccm.drjoshuatodd.com/campv4-checkout',
         permanent: false,
       },
+      // Shepherd7 now runs through its CCM webinar funnel. The route was
+      // originally misspelled "/shepherds7" and links to it exist in the wild,
+      // so both spellings point at the funnel.
+      // Deliberately NOT a /:path* wildcard: redirects are matched before the
+      // filesystem, so a wildcard would swallow /shepherds7/banner.png and
+      // /shepherds7/cover.png in public/ and break the social card.
+      {
+        source: '/shepherd7',
+        destination: 'https://ccm.drjoshuatodd.com/shepherd7-webinnar',
+        permanent: false,
+      },
+      {
+        source: '/shepherds7',
+        destination: 'https://ccm.drjoshuatodd.com/shepherd7-webinnar',
+        permanent: false,
+      },
     ]
   },
 }
