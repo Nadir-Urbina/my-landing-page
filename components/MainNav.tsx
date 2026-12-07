@@ -9,7 +9,7 @@ import { track } from '@vercel/analytics'
 export function MainNav() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
 
-  const donateUrl = "https://give.tithe.ly/?formId=fc03799a-0541-44e4-91a9-d53c7f5fd9d3"
+  const donateUrl = "https://give.tithe.ly/?formId=fc03799a-0541-44e4-91a9-d53c7f5fd9d3&fundId=62ddfc18-4b94-41ac-978c-3b14d9cdc37c&locationId=ebb1aab5-ff12-4129-8311-983143e7db4f"
 
   const handlePartnerClick = () => {
     track('partner_header_click', {
